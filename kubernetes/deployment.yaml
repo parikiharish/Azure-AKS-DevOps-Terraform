@@ -1,0 +1,26 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: azure-devops-web
+
+spec:
+  replicas: 2
+
+  selector:
+    matchLabels:
+      app: azure-devops-web
+
+  template:
+    metadata:
+      labels:
+        app: azure-devops-web
+
+    spec:
+      containers:
+        - name: azure-devops-web
+          image: azure-devops-web:v1
+          imagePullPolicy: IfNotPresent
+
+          ports:
+            - containerPort: 80

@@ -1,0 +1,23 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+*-plan.txt
+*.tfvars
+!example.tfvars
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Local files
+.vscode/
+*.log
+
+# Secrets
+.env
+.env.*
+# Terraform working directory
+.terraform/
